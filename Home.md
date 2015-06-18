@@ -1,1 +1,1 @@
-Welcome to the SheduleMe wiki!
+Schools have faced lots of problems to the manage their teachers, students and courses to teach according to time-table. They need a lot of time schedule the timetable and can be the results of various errors which causes delay in their work. This Project is designed to provide a solution that can solve such problems. ‘Schedule me’ is system, which create time table according to the data given by the user. 
